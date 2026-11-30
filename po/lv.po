@@ -278,7 +278,7 @@ msgid ""
 "If disabled, bars use the user-defined sensor colors.\n"
 "If a particular user-defined sensor color is unspecified,\n"
 "the bar color is derived from the current UI style."
-msgstr "Ja iespējots, joslu krāsas ir atkarīgas no to vērtībām (normāla, augsta, ļoti augsta).\nJa atspējots, joslas izmanto lietotāja definētās sensoru krāsas.\nJa kāda lietotāja definētā sensora krāsa nav norādīta,\njoslas krāsu nosaka pašreizējais saskarnes stils."
+msgstr "Ja iespējots, joslu krāsas ir atkarīgas no to vērtībām (parasta, augsta, ļoti augsta).\nJa atspējots, joslas izmanto lietotāja definētās sensoru krāsas.\nJa kāda lietotāja definētā sensora krāsa nav norādīta,\njoslas krāsu nosaka pašreizējais saskarnes stils."
 
 #: panel-plugin/sensors-plugin.cc:1574
 msgid "_Show title"
