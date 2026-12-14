@@ -590,25 +590,31 @@ draw_text_area (GtkWidget *widget, cairo_t *cr, const Ptr<t_sensors> &sensors)
                 if (idx_currentcolumn == 0 && idx_currentrow > 0)
                     markup += (sensors->plugin_mode == XFCE_PANEL_PLUGIN_MODE_DESKBAR) ? "\n" : " \n";
 
+                std::string text_color = feature->color_orEmpty;
+                if (feature->valid && (feature->raw_value <= feature->min_value || feature->raw_value >= feature->max_value))
+                {
+                    text_color = "#FF0000";
+                }
+
                 if(sensors->show_labels)
                 {
-                    if (!feature->color_orEmpty.empty())
-                        markup += xfce4::sprintf ("<span foreground=\"%s\">%s:</span> ", feature->color_orEmpty.c_str(), feature->name.c_str());
+                    if (!text_color.empty())
+                        markup += xfce4::sprintf ("<span foreground=\"%s\">%s:</span> ", text_color.c_str(), feature->name.c_str());
                     else
                         markup += xfce4::sprintf ("<span>%s:</span> ", feature->name.c_str());
                 }
 
                 if (sensors->show_units)
                 {
-                    if (!feature->color_orEmpty.empty())
-                        markup += xfce4::sprintf ("<span foreground=\"%s\">%s</span>", feature->color_orEmpty.c_str(), feature->formatted_value.c_str());
+                    if (!text_color.empty())
+                        markup += xfce4::sprintf ("<span foreground=\"%s\">%s</span>", text_color.c_str(), feature->formatted_value.c_str());
                     else
                         markup += xfce4::sprintf ("<span>%s</span>", feature->formatted_value.c_str());
                 }
                 else
                 {
-                    if (!feature->color_orEmpty.empty())
-                        markup += xfce4::sprintf ("<span foreground=\"%s\">%.1f</span>", feature->color_orEmpty.c_str(), feature->raw_value);
+                    if (!text_color.empty())
+                        markup += xfce4::sprintf ("<span foreground=\"%s\">%.1f</span>", text_color.c_str(), feature->raw_value);
                     else
                         markup += xfce4::sprintf ("<span>%.1f</span>", feature->raw_value);
                 }
