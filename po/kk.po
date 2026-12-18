@@ -92,14 +92,14 @@ msgstr "\"hddtemp\" орындалатын файл болып табылса д
 
 #: lib/hddtemp.cc:513 lib/hddtemp.cc:536
 msgid "Suppress this message in future"
-msgstr "Бұл хабарламаны болашақта көрсетпеу"
+msgstr "Бұл хабарламаны қайта көрсетпеу"
 
 #: lib/hddtemp.cc:531
 #, c-format
 msgid ""
 "An error occurred when executing \"%s\":\n"
 "%s"
-msgstr "\"%s\" орындау кезінде қате кетті:\n%s"
+msgstr "«%s» орындалғанда қате орын алды:\n%s"
 
 #: lib/lmsensors.cc:59
 msgid "LM Sensors"
@@ -255,7 +255,7 @@ msgstr "_мәтін"
 
 #: panel-plugin/sensors-plugin.cc:1484
 msgid "_progress bars"
-msgstr "_прогресс жолақтары"
+msgstr "_Барыс жолақтары"
 
 #: panel-plugin/sensors-plugin.cc:1485
 msgid "_tachos"
@@ -263,7 +263,7 @@ msgstr "_тахометрлер"
 
 #: panel-plugin/sensors-plugin.cc:1523
 msgid "Show _labels"
-msgstr "_Белгілерді көрсету"
+msgstr "_Жапсырмаларды көрсету"
 
 #: panel-plugin/sensors-plugin.cc:1545
 msgid "_Automatic bar colors"
@@ -275,11 +275,11 @@ msgid ""
 "If disabled, bars use the user-defined sensor colors.\n"
 "If a particular user-defined sensor color is unspecified,\n"
 "the bar color is derived from the current UI style."
-msgstr "Іске қосылса, бағандардың түстері олардың мәндеріне (қалыпты, жоғары, өте жоғары) байланысты болады.\nСөндірілсе, бағандар пайдаланушы анықтаған сенсор түстерін қолданады.\nЕгер белгілі бір пайдаланушы анықтаған сенсор түсі көрсетілмесе,\nбаған түсі ағымдағы интерфейс стилінен алынады."
+msgstr "Іске қосылса, жолақтардың түсі мәндерге (қалыпты, жоғары, өте жоғары) байланысты болады.\nСөндірілсе, жолақтарға пайдаланушы таңдаған сенсор түстері қолданылады.\nСенсордың түсі көрсетілмесе,\nжолақ түсі ағымдағы интерфейс стилінен алынады."
 
 #: panel-plugin/sensors-plugin.cc:1574
 msgid "_Show title"
-msgstr "Тақырыбын _көрсету"
+msgstr "Атауын _көрсету"
 
 #: panel-plugin/sensors-plugin.cc:1591
 msgid "_Number of text lines:"
@@ -306,7 +306,7 @@ msgstr "кіші"
 
 #: panel-plugin/sensors-plugin.cc:1649
 msgid "medium"
-msgstr "орта"
+msgstr "орташа"
 
 #: panel-plugin/sensors-plugin.cc:1650
 msgid "large"
@@ -350,7 +350,7 @@ msgstr "Екі рет шерткенде іс_ке қосу:"
 
 #: panel-plugin/sensors-plugin.cc:1853
 msgid "_View"
-msgstr "_Түрі"
+msgstr "Кө_рініс"
 
 #: panel-plugin/sensors-plugin.cc:1866
 msgid "UI style options"
@@ -358,7 +358,7 @@ msgstr "Интерфейс стилінің опциялары"
 
 #: panel-plugin/sensors-plugin.cc:1893
 msgid "_Miscellaneous"
-msgstr "Әр түр_лі"
+msgstr "Әртү_рлі"
 
 #. button icon name
 #: panel-plugin/sensors-plugin.cc:1955 src/interface.cc:111
@@ -370,7 +370,7 @@ msgid ""
 "You can change a feature's properties such as name, colours, min/max value "
 "by double-clicking the entry, editing the content, and pressing \"Return\" "
 "or selecting a different field."
-msgstr "Элементті екі рет шертіп, мазмұнын түзету және \"Return\" пернесін басу немесе басқа өрісті таңдау арқылы мүмкіндіктің атауы, түстері, мин/макс мәні сияқты қасиеттерін өзгертуге болады."
+msgstr "Элементті екі рет шертіп, мазмұнын түзету және «Return» пернесін басу немесе басқа өрісті таңдау арқылы мүмкіндіктің атауы, түстері, мин/макс мәні сияқты қасиеттерін өзгертуге болады."
 
 #: panel-plugin/sensors-plugin.cc:2073
 msgid "Show sensor values from LM sensors, ACPI, hard disks, NVIDIA"
