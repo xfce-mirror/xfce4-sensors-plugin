@@ -64,11 +64,21 @@ setup_chip (std::vector<Ptr<t_chip>> &chips, const sensors_chip_name *chip_name)
 
 
 /* -------------------------------------------------------------------------- */
+/* Reads the value of a subfeature (e.g. a limit); returns false if it's not available */
+static bool
+get_subfeature_value (const sensors_chip_name *chip_name, const sensors_feature *feature,
+                      sensors_subfeature_type type, double *value)
+{
+    const sensors_subfeature *subfeature = sensors_get_subfeature (chip_name, feature, type);
+    return subfeature && sensors_get_value (chip_name, subfeature->number, value) == 0;
+}
+
+
+/* -------------------------------------------------------------------------- */
 static void
 categorize_sensor_type_libsensors (const Ptr<t_chipfeature> &chip_feature,
                                    const sensors_feature *sensorsfeature,
-                                   const sensors_chip_name *chip_name,
-                                   int address_chipfeature)
+                                   const sensors_chip_name *chip_name)
 {
     double sensorFeature;
 
@@ -78,14 +88,10 @@ categorize_sensor_type_libsensors (const Ptr<t_chipfeature> &chip_feature,
             chip_feature->min_value = 1.0;
             chip_feature->max_value = 12.2;
 
-            if (sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_IN_MIN) &&
-                    !sensors_get_value (chip_name, address_chipfeature, &sensorFeature))
+            if (get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_IN_MIN, &sensorFeature))
                 chip_feature->min_value = sensorFeature;
 
-            if (sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_IN_MAX) &&
-                    !sensors_get_value (chip_name, address_chipfeature, &sensorFeature))
+            if (get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_IN_MAX, &sensorFeature))
                 chip_feature->max_value = sensorFeature;
 
             break;
@@ -95,9 +101,7 @@ categorize_sensor_type_libsensors (const Ptr<t_chipfeature> &chip_feature,
             chip_feature->min_value = 1000.0;
             chip_feature->max_value = 3500.0;
 
-            if (sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_FAN_MIN) &&
-                    !sensors_get_value (chip_name, address_chipfeature, &sensorFeature))
+            if (get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_FAN_MIN, &sensorFeature))
                 chip_feature->min_value = sensorFeature;
 
             break;
@@ -107,16 +111,11 @@ categorize_sensor_type_libsensors (const Ptr<t_chipfeature> &chip_feature,
             chip_feature->min_value = 0.0;
             chip_feature->max_value = 80.0;
 
-            if (sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_TEMP_MIN) &&
-                    !sensors_get_value (chip_name, address_chipfeature, &sensorFeature))
+            if (get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_TEMP_MIN, &sensorFeature))
                 chip_feature->min_value = sensorFeature;
 
-            if ((sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_TEMP_MAX) ||
-                    sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_TEMP_CRIT)) &&
-                    !sensors_get_value (chip_name, address_chipfeature, &sensorFeature))
+            if (get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_TEMP_MAX, &sensorFeature) ||
+                    get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_TEMP_CRIT, &sensorFeature))
                 chip_feature->max_value = sensorFeature;
             break;
 
@@ -125,9 +124,7 @@ categorize_sensor_type_libsensors (const Ptr<t_chipfeature> &chip_feature,
             chip_feature->min_value = 0.0;
             chip_feature->max_value = 120.0;
 
-            if (sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_POWER_MAX) &&
-                    !sensors_get_value (chip_name, address_chipfeature, &sensorFeature))
+            if (get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_POWER_MAX, &sensorFeature))
                 chip_feature->max_value = sensorFeature;
 
             break;
@@ -143,14 +140,10 @@ categorize_sensor_type_libsensors (const Ptr<t_chipfeature> &chip_feature,
             chip_feature->min_value = 0.0;
             chip_feature->max_value = 100.0;
 
-            if (sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_CURR_MIN) &&
-                    !sensors_get_value (chip_name, address_chipfeature, &sensorFeature))
+            if (get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_CURR_MIN, &sensorFeature))
                 chip_feature->min_value = sensorFeature;
 
-            if (sensors_get_subfeature (chip_name, sensorsfeature,
-                    SENSORS_SUBFEATURE_CURR_MAX) &&
-                    !sensors_get_value (chip_name, address_chipfeature, &sensorFeature))
+            if (get_subfeature_value (chip_name, sensorsfeature, SENSORS_SUBFEATURE_CURR_MAX, &sensorFeature))
                 chip_feature->max_value = sensorFeature;
 
             break;
@@ -197,7 +190,7 @@ setup_chipfeature_libsensors (const Ptr<t_chipfeature> &chip_feature,
                               const sensors_chip_name *name)
 {
     setup_chipfeature_common (chip_feature, address_chipfeature, val_sensor_feature);
-    categorize_sensor_type_libsensors (chip_feature, feature, name, address_chipfeature);
+    categorize_sensor_type_libsensors (chip_feature, feature, name);
 }
 
 
