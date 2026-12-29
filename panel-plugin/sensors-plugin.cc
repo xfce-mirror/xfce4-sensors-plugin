@@ -591,7 +591,9 @@ draw_text_area (GtkWidget *widget, cairo_t *cr, const Ptr<t_sensors> &sensors)
                     markup += (sensors->plugin_mode == XFCE_PANEL_PLUGIN_MODE_DESKBAR) ? "\n" : " \n";
 
                 std::string text_color = feature->color_orEmpty;
-                if (feature->valid && (feature->raw_value <= feature->min_value || feature->raw_value >= feature->max_value))
+                /* limits are stored as float, so compare the value with the same precision */
+                const float value = feature->raw_value;
+                if (feature->valid && (value < feature->min_value || value > feature->max_value))
                 {
                     text_color = "#FF0000";
                 }
