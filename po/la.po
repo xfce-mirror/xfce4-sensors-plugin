@@ -1,0 +1,443 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-sensors-plugin package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-07-18 11:08+0200\n"
+"PO-Revision-Date: 2013-07-03 19:16+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-panel-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Note for translators: As some laptops have several batteries such as the
+#. T440s,
+#. there might be some perturbation with the battery name here and BAT0/BAT1
+#. for
+#. power/voltage. So we prepend BAT0/1 to the battery name as well, with the
+#. result
+#. being something like "BAT1 - 45N1127". Users can then rename the batteries
+#. to
+#. their own will while keeping consistency to their power/voltage features.
+#. You might want to format this with a hyphen and without spacing, or with a
+#. dash; the result might be BAT1–Power or whatever fits your language most.
+#. Spaces allow line breaks over the tachometers.
+#. You might want to format this with a hyphen and without spacing, or with a
+#. dash; the result might be BAT1–Voltage or whatever fits your language most.
+#. Spaces allow line breaks over the tachometers.
+#: lib/acpi.cc:266 lib/acpi.cc:513 lib/acpi.cc:566
+#, c-format
+msgid "%s - %s"
+msgstr "%s - %s"
+
+#. Power with unit Watts, not Energy with Joules or kWh
+#: lib/acpi.cc:515
+msgid "Power"
+msgstr "Potentia"
+
+#: lib/acpi.cc:566
+msgid "Voltage"
+msgstr "Tēnsiō ēlectrica"
+
+#: lib/acpi.cc:607 lib/acpi.cc:618
+msgid "ACPI"
+msgstr "ACPI"
+
+#: lib/acpi.cc:610
+#, c-format
+msgid "ACPI v%s zones"
+msgstr "Zōnae ACPI v%s"
+
+#: lib/acpi.cc:731
+msgid "<Unknown>"
+msgstr "<Ignōtum>"
+
+#. only use this if no hddtemp sensor
+#. or do only use this , if it is an lmsensors device. whatever.
+#: lib/configuration.cc:116 lib/hddtemp.cc:343
+msgid "Hard disks"
+msgstr "Discī dūrī"
+
+#: lib/hddtemp.cc:102
+msgid "Don't show this message again"
+msgstr "Nōlī hoc nūntium iterum ostendere"
+
+#: lib/hddtemp.cc:144 panel-plugin/sensors-plugin.cc:1951
+#: panel-plugin/sensors-plugin.h:26
+msgid "Sensors Plugin"
+msgstr "Īnsertum sēnsōrum"
+
+#: lib/hddtemp.cc:342
+msgid "S.M.A.R.T. harddisk temperatures"
+msgstr "Temperātūrae discōrum dūrōrum S.M.A.R.T."
+
+#: lib/hddtemp.cc:499
+#, c-format
+msgid ""
+"\"hddtemp\" was not executed correctly, although it is executable. This is most probably due to the disks requiring root privileges to read their temperatures, and \"hddtemp\" not being setuid root.\n"
+"\n"
+"An easy but dirty solution is to run \"chmod u+s %s\" as root user and restart this plugin or its panel.\n"
+"\n"
+"Calling \"%s\" gave the following error:\n"
+"%s\n"
+"with a return value of %d.\n"
+msgstr "Programma \"hddtemp\" rectē nōn fūnctum est, quamquam id exsequī licet. Vērī simillimum est hoc accidisse quod ad temperātūrās discōrum legendās iūra ūtentis root requīruntur, neque \"hddtemp\" ita cōnstitūtum est ut iūribus ūtentis root fungātur (setuid root).\n\nRemedium facile sed parum tūtum est ut ūtentis root iūribus iussum \"chmod u+s %s\" exsequāris atque hoc īnsertum aut tabulam eius dēnuō initiēs.\n\nCum programma \"%s\" vocātum est, hic error ortus est:\n%s\ncum valōre redditō %d.\n"
+
+#: lib/hddtemp.cc:513 lib/hddtemp.cc:536
+msgid "Suppress this message in future"
+msgstr "Supprime hoc nūntium posthāc"
+
+#: lib/hddtemp.cc:531
+#, c-format
+msgid ""
+"An error occurred when executing \"%s\":\n"
+"%s"
+msgstr "Error accidit dum \"%s\" exsequimur:\n%s"
+
+#: lib/lmsensors.cc:59
+msgid "LM Sensors"
+msgstr "LM Sensors"
+
+#: lib/lmsensors.cc:287
+msgid "Error: Could not connect to sensors!"
+msgstr "Error: Cum sēnsōribus coniungī nōn potuit!"
+
+#: lib/nvidia.cc:75
+msgid "NVIDIA GPU core temperature"
+msgstr "Temperātūra nūcleī GPU NVIDIA"
+
+#: lib/nvidia.cc:76
+msgid "nvidia"
+msgstr "nvidia"
+
+#: lib/sensors-interface-common.cc:55 lib/sensors-interface-common.cc:56
+msgid "No sensors found!"
+msgstr "Nūllī sēnsōrēs inventī sunt!"
+
+#: lib/sensors-interface-common.cc:83
+#, c-format
+msgid "%.0f °F"
+msgstr "%.0f °F"
+
+#: lib/sensors-interface-common.cc:85
+#, c-format
+msgid "%.0f °C"
+msgstr "%.0f °C"
+
+#: lib/sensors-interface-common.cc:88
+#, c-format
+msgid "%+.3f V"
+msgstr "%+.3f V"
+
+#: lib/sensors-interface-common.cc:91
+#, c-format
+msgid "%+.3f A"
+msgstr "%+.3f A"
+
+#: lib/sensors-interface-common.cc:94
+#, c-format
+msgid "%.0f mWh"
+msgstr "%.0f mWh"
+
+#: lib/sensors-interface-common.cc:97
+#, c-format
+msgid "%.3f W"
+msgstr "%.3f W"
+
+#: lib/sensors-interface-common.cc:100
+msgid "off"
+msgstr "ināctīvum"
+
+#: lib/sensors-interface-common.cc:100
+msgid "on"
+msgstr "āctīvum"
+
+#: lib/sensors-interface-common.cc:103
+#, c-format
+msgid "%.0f rpm"
+msgstr "%.0f rpm"
+
+#: lib/sensors-interface.cc:93
+msgid "Sensors Plugin Failure"
+msgstr "Īnsertum sēnsōrum dēfēcit"
+
+#: lib/sensors-interface.cc:94
+msgid ""
+"Seems like there was a problem reading a sensor feature value.\n"
+"Proper proceeding cannot be guaranteed."
+msgstr "Difficultās accidisse vidētur dum valor proprietātis sēnsōris legitur.\nFūnctiō rēcta praestārī nōn potest."
+
+#: lib/sensors-interface.cc:127
+msgid "Sensors t_ype:"
+msgstr "_Genus sēnsōrum:"
+
+#: lib/sensors-interface.cc:145
+msgid "Description:"
+msgstr "Dēscrīptiō:"
+
+#: lib/sensors-interface.cc:172
+msgid "U_pdate interval (seconds):"
+msgstr "_Intervāllum renovātiōnis (in secundīs):"
+
+#: lib/sensors-interface.cc:206
+msgid "Name"
+msgstr "Nōmen"
+
+#: lib/sensors-interface.cc:220
+msgid "Value"
+msgstr "Valor"
+
+#: lib/sensors-interface.cc:226
+msgid "Show"
+msgstr "Ostende"
+
+#: lib/sensors-interface.cc:238
+msgid "Color"
+msgstr "Color"
+
+#: lib/sensors-interface.cc:252
+msgid "Min"
+msgstr "Minimum"
+
+#: lib/sensors-interface.cc:266
+msgid "Max"
+msgstr "Maximum"
+
+#: lib/sensors-interface.cc:299
+msgid "Temperature scale:"
+msgstr "Scāla temperātūrae:"
+
+#: lib/sensors-interface.cc:300
+msgid "_Celsius"
+msgstr "C_elsius"
+
+#: lib/sensors-interface.cc:302
+msgid "_Fahrenheit"
+msgstr "_Fahrenheit"
+
+#: lib/sensors-interface.cc:331
+msgid "_Sensors"
+msgstr "_Sēnsōrēs"
+
+#. initialize value label widget
+#: panel-plugin/sensors-plugin.cc:262 panel-plugin/sensors-plugin.cc:361
+#: panel-plugin/sensors-plugin.cc:832
+msgid "<span><b>Sensors</b></span>"
+msgstr "<span><b>Sēnsōrēs</b></span>"
+
+#. output to stdout on command line, not very useful for user, except for
+#. tracing problems
+#: panel-plugin/sensors-plugin.cc:739
+msgid ""
+"Sensors Plugin:\n"
+"Seems like there was a problem reading a sensor feature value.\n"
+"Proper proceeding cannot be guaranteed.\n"
+msgstr "Īnsertum sēnsōrum:\nDifficultās accidisse vidētur dum valor proprietātis sēnsōris legitur.\nFūnctiō rēcta praestārī nōn potest.\n"
+
+#: panel-plugin/sensors-plugin.cc:756
+msgid "No sensors selected!"
+msgstr "Nūllī sēnsōrēs sēlēctī sunt!"
+
+#: panel-plugin/sensors-plugin.cc:1482
+msgid "UI style:"
+msgstr "Fōrma ostendendī:"
+
+#: panel-plugin/sensors-plugin.cc:1483
+msgid "_text"
+msgstr "_Textus"
+
+#: panel-plugin/sensors-plugin.cc:1484
+msgid "_progress bars"
+msgstr "_Virgae prōgressūs"
+
+#: panel-plugin/sensors-plugin.cc:1485
+msgid "_tachos"
+msgstr "Tachomet_ra"
+
+#: panel-plugin/sensors-plugin.cc:1523
+msgid "Show _labels"
+msgstr "Ostende īnscrī_ptiōnēs"
+
+#: panel-plugin/sensors-plugin.cc:1545
+msgid "_Automatic bar colors"
+msgstr "Colōrēs virgārum a_utomāticī"
+
+#: panel-plugin/sensors-plugin.cc:1547
+msgid ""
+"If enabled, bar colors depend on their values (normal, high, very high).\n"
+"If disabled, bars use the user-defined sensor colors.\n"
+"If a particular user-defined sensor color is unspecified,\n"
+"the bar color is derived from the current UI style."
+msgstr "Sī haec optiō āctīva est, colōrēs virgārum secundum valōrēs eārum variantur (solitus, altus, altissimus).\nSī ināctīva est, virgae colōrēs sēnsōrum ab ūtente dēfīnītōs adhibent.\nSī color alicuius sēnsōris ab ūtente nōn dēfīnītus est,\ncolor virgae ex stīlō praesentī interfaciēī ūtentis dēsumitur."
+
+#: panel-plugin/sensors-plugin.cc:1574
+msgid "_Show title"
+msgstr "_Ostende titulum"
+
+#: panel-plugin/sensors-plugin.cc:1591
+msgid "_Number of text lines:"
+msgstr "Numerus _līneārum textūs:"
+
+#. The Xfce 4 panel can have several rows or columns. With such a mode,
+#. the plugins are allowed to span over all available rows/columns.
+#. When translating, "cover" might be replaced by "use" or "span".
+#: panel-plugin/sensors-plugin.cc:1623
+msgid "_Cover all panel rows/columns"
+msgstr "Ūtere omni_bus ōrdinibus/columnīs tabulae"
+
+#: panel-plugin/sensors-plugin.cc:1641
+msgid "F_ont size:"
+msgstr "Magnitū_dō typi:"
+
+#: panel-plugin/sensors-plugin.cc:1647
+msgid "x-small"
+msgstr "parvissima"
+
+#: panel-plugin/sensors-plugin.cc:1648
+msgid "small"
+msgstr "parva"
+
+#: panel-plugin/sensors-plugin.cc:1649
+msgid "medium"
+msgstr "media"
+
+#: panel-plugin/sensors-plugin.cc:1650
+msgid "large"
+msgstr "magna"
+
+#: panel-plugin/sensors-plugin.cc:1651
+msgid "x-large"
+msgstr "magnissima"
+
+#: panel-plugin/sensors-plugin.cc:1673
+msgid "F_ont:"
+msgstr "T_ypus:"
+
+#: panel-plugin/sensors-plugin.cc:1699
+msgid "Show _Units"
+msgstr "Ostende ū_nitātēs"
+
+#: panel-plugin/sensors-plugin.cc:1719
+msgid "Small horizontal s_pacing"
+msgstr "Spatium _horizontāle parvum"
+
+#: panel-plugin/sensors-plugin.cc:1746
+msgid "Tacho color alpha value:"
+msgstr "Valor alpha colōris tachometrī:"
+
+#: panel-plugin/sensors-plugin.cc:1761
+msgid "Tacho color value:"
+msgstr "Valor colōris tachometrī:"
+
+#: panel-plugin/sensors-plugin.cc:1789
+msgid "Suppress messages"
+msgstr "Supprime nūntia"
+
+#: panel-plugin/sensors-plugin.cc:1806
+msgid "Suppress tooltip"
+msgstr "Supprime suggestum"
+
+#: panel-plugin/sensors-plugin.cc:1826
+msgid "E_xecute on double click:"
+msgstr "E_xsequere cum bis premis:"
+
+#: panel-plugin/sensors-plugin.cc:1853
+msgid "_View"
+msgstr "_Aspectus"
+
+#: panel-plugin/sensors-plugin.cc:1866
+msgid "UI style options"
+msgstr "Optiōnēs fōrmae ostendendī"
+
+#: panel-plugin/sensors-plugin.cc:1893
+msgid "_Miscellaneous"
+msgstr "_Miscellānea"
+
+#. button icon name
+#: panel-plugin/sensors-plugin.cc:1955 src/interface.cc:111
+msgid "_Close"
+msgstr "_Claude"
+
+#: panel-plugin/sensors-plugin.cc:1986
+msgid ""
+"You can change a feature's properties such as name, colours, min/max value "
+"by double-clicking the entry, editing the content, and pressing \"Return\" "
+"or selecting a different field."
+msgstr "Nōmen, colōrēs et valōrēs minimōs maximōsque cuiusque proprietātis sēnsōris (inter alia) mūtāre potes: bis preme īnscrīptiōnem, mūtā contentum, deinde preme clāvem \"Return\" aut sēlige alium campum."
+
+#: panel-plugin/sensors-plugin.cc:2073
+msgid "Show sensor values from LM sensors, ACPI, hard disks, NVIDIA"
+msgstr "Ostende valōrēs sēnsōrum ex LM Sensors, ACPI, discīs dūrīs et NVIDIA"
+
+#: panel-plugin/xfce4-sensors-plugin.desktop.in:5
+msgid "Sensor plugin"
+msgstr "Īnsertum sēnsōrum"
+
+#: panel-plugin/xfce4-sensors-plugin.desktop.in:6
+#: src/xfce4-sensors.desktop.in:5
+msgid "Show sensor values."
+msgstr "Ostende valōrēs sēnsōrum."
+
+#. FIXME: either print nothing, or undertake appropriate action, or pop up a
+#. message box.
+#: src/actions.cc:66
+msgid ""
+"Sensors Viewer:\n"
+"Seems like there was a problem reading a sensor feature value.\n"
+"Proper proceeding cannot be guaranteed.\n"
+msgstr "Spectātor sēnsōrum:\nDifficultās accidisse vidētur dum valor proprietātis sēnsōris legitur.\nFūnctiō rēcta praestārī nōn potest.\n"
+
+#: src/interface.cc:71
+msgid "_Overview"
+msgstr "Cōns_pectus"
+
+#: src/interface.cc:93
+msgid "_Tachometers"
+msgstr "_Tachometra"
+
+#: src/interface.cc:107
+msgid "Sensors Viewer"
+msgstr "Spectātor sēnsōrum"
+
+#: src/main.cc:47
+#, c-format
+msgid ""
+"Xfce4 Sensors %s\n"
+"This program is published under the GPL v2.\n"
+"The license text can be found inside the program's source archive or under /usr/share/apps/LICENSES/GPL_V2 or at http://www.gnu.org/licenses/old-licenses/gpl-2.0.txt\n"
+msgstr "Xfce4 Sēnsōrēs %s\nHoc programma sub licentiā GPL v2 editum est.\nTextus licentiae invenīrī potest in archīvō cōdicis fontis programmatis aut in /usr/share/apps/LICENSES/GPL_V2 aut apud http://www.gnu.org/licenses/old-licenses/gpl-2.0.txt\n"
+
+#: src/main.cc:62
+#, c-format
+msgid ""
+"Xfce4 Sensors %s\n"
+"Displays information about your hardware sensors, ACPI status, harddisk temperatures and Nvidia GPU's temperature.\n"
+"Synopsis: \n"
+"  xfce4-sensors [option]\n"
+"where [option] is one of the following:\n"
+"  -h, --help    Print this help dialog.\n"
+"  -l, --license Print license information.\n"
+"  -V, --version Print version information.\n"
+"\n"
+"This program is published under the GPL v2.\n"
+msgstr "Xfce4 Sēnsōrēs %s\nOstendit īnfōrmātiōnem dē sēnsōribus apparātuum tuōrum, statū ACPI, temperātūrīs discōrum dūrōrum et temperātūrā GPU Nvidia.\nŪsus: \n  xfce4-sensors [option]\nubi [option] ūna ex hīs optiōnibus est:\n  -h, --help    Ostende hoc auxilium.\n  -l, --license Ostende īnfōrmātiōnem dē licentiā.\n  -V, --version Ostende īnfōrmātiōnem dē versiōne.\n\nHoc programma sub licentiā GPL v2 editum est.\n"
+
+#: src/main.cc:83
+#, c-format
+msgid "Xfce4 Sensors %s\n"
+msgstr "Xfce4 Sēnsōrēs %s\n"
+
+#: src/xfce4-sensors.desktop.in:4
+msgid "Sensor Viewer"
+msgstr "Spectātor sēnsōrum"
+
+#: src/xfce4-sensors.desktop.in:6
+msgid "Sensor Values Viewer"
+msgstr "Spectātor valōrum sēnsōrum"
